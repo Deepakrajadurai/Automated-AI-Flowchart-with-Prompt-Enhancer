@@ -1,0 +1,5 @@
+{
+  "name": "AI Flowchart Generator",
+  "description": "An intelligent application that generates and visualizes flowcharts from user descriptions. Users can specify layout orientation (horizontal or vertical) and customize node shapes and colors.",
+  "requestFramePermissions": []
+}
